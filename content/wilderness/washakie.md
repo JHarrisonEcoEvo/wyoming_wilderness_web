@@ -1,26 +1,25 @@
 ---
 title: "Washakie Wilderness"
 type: wilderness
-visited: false
+visited: true
 acreage: 690223
 acreage_km2: 2793.24
 elevation_range: "6,600–13,153"
-draft: true
+draft: false
 terrain: "forest"
-cover: /images/wilderness/washakie/IMG_2900.jpg
+cover: "/images/wilderness/washakie/IMG_2900.jpg"
 ---
 
 Shoshone Chief Washakie is the type where time lines seem gnarled in a knot around him. He led his people for sixty years—through conflict, settlement, and a forced cohabitation with ancient enemies. He was buried with United States military honors in 1900, lived near a hundred years, was known for a lovely tenor voice and as a consummate plains warrior. What a life!
 
 The Wilderness that bears his name is part of Shoshone National Forest, our first National Forest (1905). This is the largest Wilderness in Wyoming.
 
-A place of rugged and broken rock, not shining granite spires. The mountains in this place—they feel old, visceral, earthy, incarnadine. They do not offer the kind of vistas that are turned into jigsaw puzzles, not for lack of beauty, but because they hold the kind of rawness that defies capture. Atop one of these peaks, marveling at the view, a friend of mine said to me that they 'were not city slicker mountains'. That sums it up well.
+A place of rugged and broken rock, not shining granite spires. The mountains in this place—they feel old, visceral, earthy, incarnadine. They offer the kind of vistas that are rarely turned into jigsaw puzzles, not for lack of beauty, but because they hold the kind of rawness that defies capture. Atop one of Washakie's peaks, while marveling at the view, a friend of mine said to me that they 'were not city slicker mountains'. That sums it up well.
 
 ## Chief Washakie
 
 > Washakie’s steadfast loyalty to the government, despite the ill-treatment he
-> had received at its hands in the matter of being required to accept the
-> Arapahoes as “guests” for a period of something like a half-century, is
+> had received at its hands...for a period of something like a half-century, is
 > indeed remarkable. Our indian policy, or rather the lack of a sane one,
 > marked by broken treaties, dishonest agents, ignorant and tactless handling
 > of the entire subject and the infliction of untold misery on our indian wards,
@@ -31,25 +30,42 @@ A place of rugged and broken rock, not shining granite spires. The mountains in 
 >
 > —William Carey Brown, who commanded Fort Washakie in 1898-99
 
-Washakie has been translated various ways, but most invocations refer to a rattler made of some part of buffalo (one source said the 'pate', the other a scrotum, others the bladder) filled with rocks and attached to a stick. The Chief used this rattle to scare his enemies' horses in battle. He apparently was fond of rattles—his son said the Chief regularly sang with rattle accompaniment.
+<figure class="portrait">
+  <img src="/images/wilderness/washakie/Washakie.jpg" alt="Chief Washakie holding a catlinite pipe">
+  <figcaption>Chief Washakie, before 1900. Photo by Baker and Johnston. National Anthropological Archives, Smithsonian Institution, via Wikimedia Commons (public domain).</figcaption>
+</figure>
 
-The Chief negotiated a treaty that gave his people the sole right to the Wind River Valley. The reservation size was originally 3.77 million acres but was whittled down to about half that before treaty signing in 1868. In 1878, the U.S. put the Arapaho on the reservation for what was supposed to be temporary stay while a reservation down in Colorado was sorted. But, that never materialized. The Arapaho and Shoshone were enemies, though some sources say Chief Washakie had Arapahoe friends.
+The name Washakie has been translated various ways, but most invocations refer to a rattler made of some part of buffalo (one source said the pate, another the scrotum, others the bladder) filled with rocks and attached to a stick. The Chief used this rattle to scare his enemies' horses in battle. He apparently was fond of rattles—his son said the Chief regularly sang with such accompaniment.
+
+As the US pioneered its way West, the Chief negotiated a treaty that gave his people the sole right to the Wind River Valley. The reservation size was originally 3.77 million acres but was whittled down to about half that before treaty signing in 1868. In 1878, the U.S. put the Arapaho on the reservation for what was supposed to be temporary stay while a reservation down in Colorado was sorted. That reservation never materialized. The Arapaho and Shoshone were historical enemies, though some sources say Chief Washakie had Arapahoe friends. The cohabitation was indeed [strained](https://www.wyohistory.org/encyclopedia/arapaho-arrive-two-nations-one-reservation).
 
 The U.S. did not do right by either tribe (big surprise there), but it does seem like Chief Washakie's diplomacy helped stave off particularly violent depredations.
 
-Anecdotes abound about the Chief.
+## Anecdotes abound about the Chief.
 
-The Crow and the Shoshone were fighting over hunting grounds when Chief Washakie proposed a one-on-one fight. Winner take all. Washakie killed his man and ate his heart. The blood soaked into what is called Crowheart Butte today. In John McPhee's great book Rising From the Plains, he quotes Washakie as explaining his actions to a friend thus, “Well, Johnny, when you’re young and full of life you do strange things.”
+The Crow and the Shoshone were fighting over hunting grounds when Chief Washakie proposed a one-on-one fight with Chief Big Robber. Washakie killed his man and ate his heart. The blood soaked into what is called Crowheart Butte today.
 
-Another good one: the government built the Chief a big house on the reservation. Apparently it was too cold ('heap cold'), so the Chief kept his favorite horse in it and slept in a tepee.
+<figure class="photo">
+  <img src="/images/wilderness/washakie/crowheart.jpg" alt="Crowheart Butte rising above the Wind River Basin, with snow-capped mountains to the left">
+  <figcaption>Crowheart Butte, Fremont County, 2016. Photo by Carol M. Highsmith. Gates Frontiers Fund Wyoming Collection, Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division (no known restrictions on publication). Hopefully I can take my own photo of this nice hill someday.</figcaption>
+</figure>
 
-## The Washakie Wilderness lies within the first National Forest
+In John McPhee's great book Rising From the Plains, he quotes Washakie as explaining his actions to a friend thus, “Well, Johnny, when you’re young and full of life you do strange things.”
+
+Some say the heart was lanced instead of eaten as an honorarium to Chief Big Robber's bravery. This may indeed be more likely, notwithstandig the McPhee quote.Never let the facts get in the way of a good story. For the story as it has been passed down by those closest see this [article](https://wyofile.com/battle-crowheart-butte/_) in WyoFile.
+
+Another good one: the government built the Chief a big house on the reservation. Apparently it was too cold ('heap cold'), so the Chief kept his favorite horse in it and slept in a tepee instead. I like that style.
+
+## The Washakie Wilderness lies within our first National Forest
+
+<figure class="portrait">
+  <img src="/images/wilderness/washakie/Alexander_Archibald_Anderson.jpg" alt="Abraham Archibald Anderson">
+  <figcaption>Abraham Archibald Anderson. Engraving from The National Cyclopaedia of American Biography, J. T. White, 1910, via Wikimedia Commons (public domain in the U.S.).</figcaption>
+</figure>
 
 In the late 1800s, traveling sheepherders regularly set fire to Absarokan forests for two reasons: the forage green-up following a burn and easier travel for their herds. The problem was that these interlopers were damaging the range of the local sheepherders, ruining timber, and, perhaps most importantly, compromising the high-country watersheds upon which all farming in the state depended.
 
-Abraham Archibald Anderson noted the smoke plumes from his ranch, and took his concerns to Theodore Roosevelt's desk. How did he come by such access? Well, Anderson was first a businessman, then married Elizabeth Milbank, who was rich. Apparently Anderson knew everyone that was anyone—even helping design Buffalo Bill Cody's guest ranch. Anderson studied art in Paris, specializing in portraiture, and was a boon to the artists of New York. He maintained a ten story studio complex. Eventually he bought land in Wyoming (it has inspired artists for as long as people have had eyes to see) and set up a ranch.
-
-![Abraham Archibald Anderson](/images/wilderness/washakie/Alexander_Archibald_Anderson.jpg)
+The well-named Abraham Archibald Anderson noted the smoke plumes from his ranch, and took his concerns to Theodore Roosevelt's desk. How did he come by such access? Well, Anderson was first a businessman, then married Elizabeth Milbank, who was rich. Apparently Anderson knew everyone that was anyone—even helping design Buffalo Bill Cody's guest ranch. Anderson studied art in Paris, specializing in portraiture, and was a boon to the artists of New York. He maintained a ten story studio complex. Eventually he bought land in Wyoming (it has inspired artists for as long as people have had eyes to see) and set up a ranch.
 
 Anderson's tale of unchecked fire landed well with Roosevelt.
 
@@ -90,7 +106,7 @@ Geological idiosyncrasies abound here as well. The area is known for petrified w
 
 ![Frost heave, presumably, worked this act of levitation over the eons.](/images/wilderness/washakie/IMG_2898.jpg)
 
-The Devil's Graveyard also deserves mention. This is a flat-topped mountain near Wiggins Fork. The summit is spiked with upturned granite slabs.
+The Devil's Graveyard also deserves mention. This is a flat-topped mountain near Wiggins Fork. The summit is spiked with upturned granite slabs. The work of frost heave enacted over the eons presumably. 
 
 ## News
 
