@@ -110,7 +110,7 @@ The Devil's Graveyard also deserves mention. This is a flat-topped mountain near
 
 ## News
 
-133 years ago a group of surveyors was marking the boundaries of what was to be America's first forest reserve—the Yellowstone Park Timber Land Reserve. This reserve turned into the Shoshone National Forest. It was Oct 3, 1893. A storm came up, dumped five feet of powder, and they hunkered down.
+133 years ago a group of surveyors was marking the boundaries of what was to be America’s first forest reserve—the Yellowstone Park Timber Land Reserve. This reserve turned into the Shoshone National Forest. It was Oct 3, 1893. A storm came up, dumped five feet of powder, and they hunkered down in a pocket in the mountas that later became esconced within the Washakie Wilderness.
 
 Whenever humans have to sit somewhere for long they feel compelled to make a mark. Art, graffiti, brief jabs at life's brevity—postscripts to those who follow. Throughout Wyoming there are such marks. The surveyors left theirs on an Engelmann spruce. ([For photos see this article in WyoFile](https://wyofile.com/momentum-builds-to-save-tree-yellowstone-forest-reserve-surveyors-inscribed-132-years-ago/))
 
